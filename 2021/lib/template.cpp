@@ -78,4 +78,4 @@ template <typename T> std::vector<T> slice(std::vector<T> &v, int m, int n) {
   return vec;
 }
 
-//includes, find
+// includes, find
